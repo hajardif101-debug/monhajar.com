@@ -1,4 +1,4 @@
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('Page chargée');
-    // Ajoutez ici votre code JavaScript
+    console.log('Site sportif chargé');
+    // Ajoutez ici votre code JS pour les animations, formulaires, etc.
 });
